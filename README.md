@@ -6,7 +6,7 @@
   <a href="https://twitter.com/billxbf/status/1663713374910251009?s=20">Twitter</a> 
 </p>
 
-⚠️ **Beaking News** The official (and better) implementation of ReWOO has been integrated into [Gentopia](https://github.com/Gentopia-AI/Gentopia). Check below how ReWOO 
+> The official (and better) implementation of ReWOO has been integrated into [Gentopia](https://github.com/Gentopia-AI/Gentopia). Check below how ReWOO 
 helps an agent called `elon` to **<ins>half</ins>** the execution time from *ReAct*.
 
 https://github.com/billxbf/ReWOO/assets/65674752/a7c7772f-7e84-453f-9b1e-782cf2b4589a
